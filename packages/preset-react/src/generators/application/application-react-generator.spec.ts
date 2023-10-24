@@ -4,12 +4,16 @@ import { getRecursiveFileContents } from '@solana-developers/preset-common'
 import { normalizeApplicationReactSchema } from '../../utils/normalize-application-react-schema'
 
 import { applicationReactGenerator } from './application-react-generator'
-import { ApplicationReactSchema, ApplicationReactUiLibrary } from './application-react-schema'
+import {
+  ApplicationReactSchema,
+  ApplicationReactUiLibrary,
+  NormalizedApplicationReactSchema,
+} from './application-react-schema'
 
 describe('application react generator', () => {
   let tree: Tree
   const rawOptions: ApplicationReactSchema = { name: 'test-app' }
-  const options = normalizeApplicationReactSchema(rawOptions)
+  const options: NormalizedApplicationReactSchema = normalizeApplicationReactSchema(rawOptions)
 
   beforeEach(() => {
     tree = createTreeWithEmptyWorkspace()
