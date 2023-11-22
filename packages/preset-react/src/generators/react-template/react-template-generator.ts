@@ -1,10 +1,10 @@
 import { generateFiles, Tree } from '@nx/devkit'
 import * as path from 'path'
-import { applicationSubstitutions } from '../../utils'
+import { reactApplicationSubstitutions } from '../../utils'
 import { ReactTemplateSchema } from './react-template-schema'
 
 export async function reactTemplateGenerator(tree: Tree, options: ReactTemplateSchema) {
-  const substitutions = applicationSubstitutions({
+  const substitutions = reactApplicationSubstitutions({
     anchor: options.anchor,
     anchorName: options.anchorName,
     name: options.webName,
