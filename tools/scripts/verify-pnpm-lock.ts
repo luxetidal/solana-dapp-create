@@ -1,6 +1,6 @@
 import { readFileSync } from 'fs'
 
-const lockFile: string = './yarn.lock'
+const lockFile: string = './pnpm-lock.yaml'
 const needle: string = 'http://localhost'
 
 // Read the lock file
